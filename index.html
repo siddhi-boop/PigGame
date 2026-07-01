@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pig Game</title>
+</head>
+<style>
+      * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+  }
+
+  .game {
+    width: 700px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    padding: 30px;
+    text-align: center;
+  }
+
+  .players {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+  }
+
+  .player {
+    flex: 1;
+    background: #f8f8f8;
+    padding: 20px;
+    border-radius: 15px;
+  }
+
+  .player h2 {
+    margin-bottom: 15px;
+  }
+
+  .score {
+    font-size: 3rem;
+    font-weight: bold;
+    color: #e63946;
+  }
+
+  .dice {
+    margin: 30px 0;
+  }
+
+  #diceNumber {
+    font-size: 5rem;
+    color: #333;
+  }
+
+  button {
+    border: none;
+    padding: 12px 24px;
+    font-size: 1rem;
+    border-radius: 10px;
+    cursor: pointer;
+    background: #4361ee;
+    color: white;
+    transition: 0.3s;
+  }
+
+  button:hover {
+    transform: translateY(-2px);
+  }
+
+  .active {
+    border: 3px solid #4361ee;
+    background: #eef2ff;
+  }
+
+         
+    </style>
+<body>
+      <div class="game">
+  <div class="players">
+    <div class="player active" id="player1">
+      <h2>Player 1</h2>
+      <div class="score">0</div>
+    </div>
+
+    <div class="player" id="player2">
+      <h2>Player 2</h2>
+      <div class="score">0</div>
+    </div>
+  </div>
+
+  <div class="dice">
+    <img id="diceImg" src="diceImg/dice_1.png" alt="">
+    <h2 id="diceNumber"> 0</h2>
+  </div>
+
+  <button id="diceBtn">Roll Dice</button>
+  <button id="reset">Reset</button>
+</div>
+<script src="pigGame.js"></script>
+</body>
+</html>
